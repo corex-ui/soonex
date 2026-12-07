@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2
+
+- Update `corex`, `corex_design`, and `corex_mcp` to 0.2.4. That also pulls Phoenix 1.8.17, LiveView 1.2.15, Bandit 1.15.0, and `plug_crypto` 2.2.1, which cover the security fixes in the Corex 0.2.4 notes.
+
 ## 0.3.1
 
 - Version `site.css` and `site.js` URLs in production builds (`?v=` plus the commit SHA, or the build time outside GitHub Actions) so visitors get new styles after a deploy without a hard refresh.
