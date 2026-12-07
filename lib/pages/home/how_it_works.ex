@@ -43,6 +43,7 @@ defmodule Soonex.HomePage.HowItWorks do
               id={"soonex-how-copy-#{item.meta.id}"}
               class="clipboard ui-accent ui-size-sm ui-width-fit"
               value={item.meta.command}
+              trigger_aria_label={"Copy #{item.meta.command_label}"}
             >
               <:label class="sr-only">{item.meta.command}</:label>
               <:copy>

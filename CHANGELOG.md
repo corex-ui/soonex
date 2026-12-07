@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.2
+
+- Update `corex`, `corex_design`, and `corex_mcp` to 0.2.4. That also pulls Phoenix 1.8.17, LiveView 1.2.15, Bandit 1.15.0, and `plug_crypto` 2.2.1, which cover the security fixes in the Corex 0.2.4 notes.
+- Update the rest of the lock to the newest versions the requirements allow, including Tableau 0.31.0, MDEx 0.15.1, hackney 4.12.5, and a11y_audit 0.6.0 (axe-core 4.14).
+- Tableau 0.31 moves the dev server to `tableau_dev_server` and calls markdown converters with `convert/1`. Clipboard buttons name themselves with their visible label so the new axe rule passes.
+- `color` 1.0.0 and `libgraph` 0.17.1 stay put: Corex Design requires `color ~> 0.11`, and Tableau requires `libgraph ~> 0.16.0`.
+
 ## 0.3.1
 
 - Version `site.css` and `site.js` URLs in production builds (`?v=` plus the commit SHA, or the build time outside GitHub Actions) so visitors get new styles after a deploy without a hard refresh.
