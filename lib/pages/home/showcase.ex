@@ -44,6 +44,7 @@ defmodule Soonex.HomePage.Showcase do
               id="soonex-preview-copy"
               class="clipboard ui-accent ui-size-sm ui-width-fit mt-6"
               value="mix corex.design.build"
+              trigger_aria_label="Copy build command"
             >
               <:label class="sr-only">mix corex.design.build</:label>
               <:copy>

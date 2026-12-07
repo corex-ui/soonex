@@ -31,7 +31,8 @@ defmodule Soonex.MixProject do
   defp deps do
     [
       {:tableau, "~> 0.30"},
-      {:mdex, "~> 0.13.2", override: true},
+      {:tableau_dev_server, "~> 0.1.0", only: [:dev, :test]},
+      {:mdex, "~> 0.15", override: true},
       {:tailwind, "~> 0.3", runtime: Mix.env() == :dev},
       {:phoenix_live_view, "~> 1.0"},
       {:esbuild, "~> 0.10", runtime: Mix.env() == :dev},
@@ -51,13 +52,13 @@ defmodule Soonex.MixProject do
       {:makeup, "~> 1.2"},
       {:makeup_elixir, "~> 1.0"},
       {:makeup_eex, "~> 2.0"},
-      {:makeup_html, "~> 0.2"},
+      {:makeup_html, "~> 1.0"},
       {:makeup_css, "~> 0.2"},
       {:makeup_js, "~> 0.1"},
       {:rustler_precompiled, "~> 0.9", override: true},
       {:makeup_syntect, "~> 0.1.4"},
       {:wallaby, "~> 0.30", only: :test, runtime: false},
-      {:a11y_audit, "~> 0.5.0", only: :test, runtime: false},
+      {:a11y_audit, "~> 0.6", only: :test, runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:ex_slop, "~> 0.1", only: [:dev, :test], runtime: false},
       {:usage_rules, "~> 1.1", only: :dev}

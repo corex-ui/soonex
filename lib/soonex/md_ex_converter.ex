@@ -3,8 +3,14 @@ defmodule Soonex.MDExConverter do
 
   alias Soonex.Markdown.CodeBlocks
 
-  def convert(_filepath, _front_matter, body, %{site: %{config: config}}) do
-    html = MDEx.to_html!(body, config.markdown[:mdex])
+  def convert(body, overrides \\ []) when is_binary(body) do
+    mdex =
+      :tableau
+      |> Application.get_env(:config, [])
+      |> get_in([:markdown, :mdex])
+      |> List.wrap()
+
+    html = MDEx.to_html!(body, Keyword.merge(mdex, overrides))
     CodeBlocks.transform(html)
   end
 end

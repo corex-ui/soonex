@@ -7,8 +7,6 @@ config :tableau, :reloader,
     ~r"^assets/.*.(css|js)"
   ]
 
-config :web_dev_utils, :reload_log, true
-
 config :soonex, :public_path_prefix, ""
 
 config :esbuild,
